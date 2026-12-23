@@ -1,99 +1,118 @@
+
+<!-- Generated from profile/config.json -->
+
+<!-- NEON PROFILE HEADER + ANIMATED PROGRAMMER CHARACTER -->
 <table>
 <tr>
-<td width="65%">
+<td width="58%" valign="middle" align="center">
 
-# 👋 Hi, I'm Srujan Bagalakota
+<img src="profile/cards/header.svg" width="100%" alt="Animated electric blue neon introduction"/>
 
-### 🚀 Aspiring Data Analyst | Aspiring Full Stack Developer
+<p>Learning by building practical projects and strengthening my software and data skills.</p>
 
-Welcome to my GitHub profile!
-
-I'm passionate about learning new technologies and building real-world projects.
+<p>
+<a href="https://www.linkedin.com/in/srujan-bagalakota-965411321/">LinkedIn</a>
+·
+<a href="mailto:srujanbagalakota@gmail.com">Email</a>
+·
+<a href="https://github.com/srujan590">GitHub</a>
+</p>
 
 </td>
+<td width="42%" align="center" valign="middle">
 
-<td width="35%" align="center">
-
-<img src="assets/character.png" width="250"/>
+<img src="assets/srujan-neon-outline.gif" width="100%" alt="Srujan sitting with laptop, books and animated electric blue neon outline"/>
 
 </td>
 </tr>
 </table>
 
-## 🛠️ Tech Stack
+---
 
+<!-- ABOUT ME -->
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,firebase,supabase,python,mysql,git,github,vscode&theme=dark" />
-
+<img src="profile/cards/about.svg" width="100%" alt="Animated About Me neon card"/>
 </p>
 
-## 🌐 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/srujan-bagalakota-965411321/)
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=srujanbagalakota@gmail.com)
----
-
-## 📚 Currently Learning
-
-- Data Analytics
-- Full Stack Development
-- Advanced SQL
-- Power BI Dashboards
-- React Projects
-
----
----
-
-# 🚀 Featured Projects
-
-### 🎓 EduAccess
-A smart education platform for managing notes, question papers, study planner, authentication, and cloud storage.
-
-**Tech Used:** HTML • CSS • JavaScript • Firebase • Supabase
-
----
-
-### 📚 NotesHub
-A notes sharing platform with upload approval workflow, cloud storage, and PDF management.
-
-**Tech Used:** HTML • CSS • JavaScript • Firebase • Supabase
-
----
-
-### 📊 Power BI Sales Dashboard
-Interactive dashboard showing sales, profit, KPIs, trends, and business insights.
-
-**Tech Used:** Power BI • Excel • SQL
-
----
-
-## 📫 Contact
-
-📧 Email: srujanbagalakota@gmail.com
-
----
-
-⭐ **Learn. Build. Improve with Consistency...**
-
----
-
-## 📈 Contribution Graph
-
+<!-- TECHNOLOGY STACK -->
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=srujan590&theme=tokyo-night&hide_border=true" />
-</p>
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/srujan590/srujan590/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+<img src="profile/cards/stack.svg" width="100%" alt="Animated Technology Stack neon card"/>
 </p>
 
+<!-- ANIMATED FEATURED PROJECTS -->
+<p align="center">
+<img src="profile/cards/projects.svg" width="100%" alt="Five animated electric blue neon project cards"/>
+</p>
+
+<!-- PROJECT REPOSITORIES -->
+## 🚀 Featured Project Repositories
+
+### 1. EduAccess
+Education platform for notes, question papers, study planning and cloud storage.
+
+**Tech:** HTML · CSS · JavaScript · Firebase · Supabase
+
+[View GitHub Profile](https://github.com/srujan590)
+
 ---
 
-## 💡 Quote
+### 2. NotesHub
+Notes sharing platform with upload approval and PDF management.
 
-> **"Learn. Build. Improve with Consistency."**
+**Tech:** HTML · CSS · JavaScript · Firebase · Supabase
+
+[View GitHub Profile](https://github.com/srujan590)
+
+---
+
+### 3. GradeMate
+Academic platform for semester SGPA and CGPA management.
+
+**Tech:** React · Supabase
+
+[View GitHub Profile](https://github.com/srujan590)
+
+---
+
+### 4. Sujju BaaS
+Backend-as-a-Service platform with authentication, API keys and PostgreSQL.
+
+**Tech:** React · FastAPI · PostgreSQL
+
+[View GitHub Profile](https://github.com/srujan590)
+
+---
+
+### 5. Power BI Sales Dashboard
+Interactive sales dashboard with KPIs, profit and business insights.
+
+**Tech:** Power BI · Excel · SQL
+
+[View GitHub Profile](https://github.com/srujan590)
+
+---
+
+<!-- CONTACT LINKS -->
+<p align="center">
+<img src="profile/cards/links.svg" width="100%" alt="Animated neon contact links"/>
+</p>
+
+<!-- CLICKABLE CONTACT BADGES -->
+<p align="center">
+<a href="https://www.linkedin.com/in/srujan-bagalakota-965411321/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="mailto:srujanbagalakota@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+&nbsp;
+<a href="https://github.com/srujan590" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
+</p>
+
+<!-- NEON FOOTER -->
+<p align="center">
+<img src="profile/cards/footer.svg" width="100%" alt="Animated neon footer"/>
+</p>

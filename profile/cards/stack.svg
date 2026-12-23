@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="337" viewBox="0 0 1000 337">
+  <defs><filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  
+<style>
+  .bg{fill:#0D1426;stroke:#183A66;stroke-width:2}
+  .txt{font-family:Arial,sans-serif;fill:#EAF4FF}
+  .muted{font-family:Arial,sans-serif;fill:#91A8C4}
+  .blue{fill:none;stroke:#329BFF;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+  .tube{stroke-dasharray:1;stroke-dashoffset:1;opacity:0;animation:draw 7s ease-in-out infinite}
+  .tube2{stroke-dasharray:1;stroke-dashoffset:1;opacity:0;animation:draw 8s ease-in-out infinite;animation-delay:1.1s}
+  .glow{filter:url(#glow)}
+  .tile{fill:#101E35;stroke:#329BFF;stroke-opacity:.65;stroke-width:1.4}
+  .pulse{animation:pulse 3s ease-in-out infinite}
+  .typing{animation:fade 5s ease-in-out infinite}
+  @keyframes draw{0%,8%{stroke-dashoffset:1;opacity:0}18%,72%{stroke-dashoffset:0;opacity:1}90%,100%{stroke-dashoffset:-1;opacity:0}}
+  @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+  @keyframes fade{0%,15%{opacity:.25}35%,85%{opacity:1}100%{opacity:.25}}
+  @media(prefers-reduced-motion:reduce){.tube,.tube2,.pulse,.typing{animation:none;opacity:1;stroke-dashoffset:0}}
+</style><rect x="2" y="2" width="996" height="333" rx="24" class="bg"/>
+  <rect x="13" y="13" width="974" height="311" rx="18" class="blue tube glow" pathLength="1"/>
+  <text x="34" y="49" class="txt" font-size="23" font-weight="700">TOOLS I WORK WITH</text><rect x="32" y="83" width="215" height="39" rx="11" class="tile"/>
+ <rect x="32" y="83" width="215" height="39" rx="11" class="blue tube glow" pathLength="1" style="animation-delay:0s"/>
+ <circle cx="50" cy="102" r="5" fill="#329BFF" class="pulse"/>
+ <text x="66" y="108" class="txt" font-size="16">HTML</text><rect x="270" y="83" width="215" height="39" rx="11" class="tile"/>
+ <rect x="270" y="83" width="215" height="39" rx="11" class="blue tube glow" pathLength="1" style="animation-delay:0.25s"/>
+ <circle cx="288" cy="102" r="5" fill="#329BFF" class="pulse"/>
+ <text x="304" y="108" class="txt" font-size="16">CSS</text><rect x="508" y="83" width="215" height="39" rx="11" class="tile"/>
+ <rect x="508" y="83" width="215" height="39" rx="11" class="blue tube glow" pathLength="1" style="animation-delay:0.5s"/>
+ <circle cx="526" cy="102" r="5" fill="#329BFF" class="pulse"/>
+ <text x="542" y="108" class="txt" font-size="16">JavaScript</text><rect x="746" y="83" width="215" height="39" rx="11" class="tile"/>
+ <rect x="746" y="83" width="215" height="39" rx="11" class="blue tube glow" pathLength="1" style="animation-delay:0.75s"/>
+ <circle cx="764" cy="102" r="5" fill="#329BFF" class="pulse"/>
+ <text x="780" y="108" class="txt" font-size="16">Bootstrap</text><rect x="32" y="141" width="215" height="39" rx="11" class="tile"/>
+ <rect x="32" y="141" width="215" height="39" rx="11" class="blue tube glow" pathLength="1" style="animation-delay:1s"/>
+ <circle cx="50" cy="160" r="5" fill="#329BFF" class="pulse"/>
+ <text x="66" y="166" class="txt" font-size="16">React</text><rect x="270" y="141" width="215" height="39" rx="11" class="tile"/>
+ <rect x="270" y="141" width="215" height="39" rx="11" class="blue tube glow" pathLength="1" style="animation-delay:1.25s"/>
+ <circle cx="288" cy="160" r="5" fill="#329BFF" class="pulse"/>
+ <text x="304" y="166" class="txt" font-size="16">Python</text><rect x="508" y="141" width="215" height="39" rx="11" class="tile"/>
+ <rect x="508" y="141" width="215" height="39" rx="11" class="blue tube glow" pathLength="1" style="animation-delay:1.5s"/>
+ <circle cx="526" cy="160" r="5" fill="#329BFF" class="pulse"/>
+ <text x="542" y="166" class="txt" font-size="16">SQL</text><rect x="746" y="141" width="215" height="39" rx="11" class="tile"/>
+ <rect x="746" y="141" width="215" height="39" rx="11" class="blue tube glow" pathLength="1" style="animation-delay:0s"/>
+ <circle cx="764" cy="160" r="5" fill="#329BFF" class="pulse"/>
+ <text x="780" y="166" class="txt" font-size="16">MySQL</text><rect x="32" y="199" width="215" height="39" rx="11" class="tile"/>
+ <rect x="32" y="199" width="215" height="39" rx="11" class="blue tube glow" pathLength="1" style="animation-delay:0.25s"/>
+ <circle cx="50" cy="218" r="5" fill="#329BFF" class="pulse"/>
+ <text x="66" y="224" class="txt" font-size="16">Firebase</text><rect x="270" y="199" width="215" height="39" rx="11" class="tile"/>
+ <rect x="270" y="199" width="215" height="39" rx="11" class="blue tube glow" pathLength="1" style="animation-delay:0.5s"/>
+ <circle cx="288" cy="218" r="5" fill="#329BFF" class="pulse"/>
+ <text x="304" y="224" class="txt" font-size="16">Supabase</text><rect x="508" y="199" width="215" height="39" rx="11" class="tile"/>
+ <rect x="508" y="199" width="215" height="39" rx="11" class="blue tube glow" pathLength="1" style="animation-delay:0.75s"/>
+ <circle cx="526" cy="218" r="5" fill="#329BFF" class="pulse"/>
+ <text x="542" y="224" class="txt" font-size="16">Git</text><rect x="746" y="199" width="215" height="39" rx="11" class="tile"/>
+ <rect x="746" y="199" width="215" height="39" rx="11" class="blue tube glow" pathLength="1" style="animation-delay:1s"/>
+ <circle cx="764" cy="218" r="5" fill="#329BFF" class="pulse"/>
+ <text x="780" y="224" class="txt" font-size="16">GitHub</text><rect x="32" y="257" width="215" height="39" rx="11" class="tile"/>
+ <rect x="32" y="257" width="215" height="39" rx="11" class="blue tube glow" pathLength="1" style="animation-delay:1.25s"/>
+ <circle cx="50" cy="276" r="5" fill="#329BFF" class="pulse"/>
+ <text x="66" y="282" class="txt" font-size="16">VS Code</text></svg>

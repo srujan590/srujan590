@@ -1,0 +1,75 @@
+
+{
+  "username": "srujan590",
+  "name": "Srujan Bagalakota",
+  "shortName": "SRUJAN",
+  "role": "Aspiring Data Analyst | Full Stack Developer",
+  "location": "Andhra Pradesh, India",
+  "email": "srujanbagalakota@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/srujan-bagalakota-965411321/",
+  "character": "assets/character.png",
+  "theme": {
+    "background": "#070B16",
+    "card": "#0D1426",
+    "border": "#183A66",
+    "neon": "#329BFF",
+    "soft": "#8BC8FF",
+    "text": "#EAF4FF",
+    "muted": "#91A8C4"
+  },
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "React",
+    "Python",
+    "SQL",
+    "MySQL",
+    "Firebase",
+    "Supabase",
+    "Git",
+    "GitHub",
+    "VS Code"
+  ],
+  "learning": [
+    "Data Analytics",
+    "Full Stack Development",
+    "Advanced SQL",
+    "Power BI",
+    "React Projects"
+  ],
+  "projects": [
+    {
+      "name": "EduAccess",
+      "description": "Education platform for notes, question papers, study planning and cloud storage.",
+      "tech": "HTML · CSS · JavaScript · Firebase · Supabase",
+      "url": "https://github.com/srujan590"
+    },
+    {
+      "name": "NotesHub",
+      "description": "Notes sharing platform with upload approval and PDF management.",
+      "tech": "HTML · CSS · JavaScript · Firebase · Supabase",
+      "url": "https://github.com/srujan590"
+    },
+    {
+      "name": "GradeMate",
+      "description": "Academic platform for semester SGPA and CGPA management.",
+      "tech": "React · Supabase",
+      "url": "https://github.com/srujan590"
+    },
+    {
+      "name": "Sujju BaaS",
+      "description": "Backend-as-a-Service platform with authentication, API keys and PostgreSQL.",
+      "tech": "React · FastAPI · PostgreSQL",
+      "url": "https://github.com/srujan590"
+    },
+    {
+      "name": "Power BI Sales Dashboard",
+      "description": "Interactive sales dashboard with KPIs, profit and business insights.",
+      "tech": "Power BI · Excel · SQL",
+      "url": "https://github.com/srujan590"
+    }
+  ],
+  "footer": "Learn. Build. Improve with Consistency."
+}
